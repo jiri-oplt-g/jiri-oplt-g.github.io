@@ -9,3 +9,4 @@
 - [Robert Kraft](https://drive.google.com/drive/folders/1XjpoYxanhMNxKApxmMzfh1Y1g9Hueth_)
     - [Muž z neznáma](https://docs.google.com/document/d/1MgBWKqLN9BCI0Vq51gTG5skPi5Dn60qn)
         - [Červený zámek](https://docs.google.com/document/d/1MgBWKqLN9BCI0Vq51gTG5skPi5Dn60qn#bookmark=id.ud7ezj7jp1sh) 
+        - [Samurajův meč](https://docs.google.com/document/d/1MgBWKqLN9BCI0Vq51gTG5skPi5Dn60qn#bookmark=id.4he2gl35pcmw)
