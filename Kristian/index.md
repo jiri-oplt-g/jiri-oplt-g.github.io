@@ -1,12 +1,12 @@
+---
+title: Kristiánovy stránky
+---
+
 <style>
   body {
     background-color: beige;
   }
 </style>
-
----
-title: Kristiánovy stránky
----
 
 # Kristián Oplt
 
