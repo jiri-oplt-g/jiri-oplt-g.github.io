@@ -1,6 +1,6 @@
 <style>
   body {
-    background-color: gold;
+    background-color: beige;
   }
 </style>
 
