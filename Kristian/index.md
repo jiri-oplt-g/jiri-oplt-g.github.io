@@ -28,3 +28,4 @@
 ### MUDr. Jan Hnízdil
 - [Jak si pes MUDr. Hnízdila VYBRAL SVOBODU. Co si VYBEREME MY??? (18. 1. 2023)](https://www.youtube.com/watch?v=f8D00oAsfSs)
 - [Jak vyzrát na obezitu? Vysvětluje lékař Jan Hnízdil!  9.4.2015](https://www.youtube.com/watch?v=wMde43mbjCg)
+- [Jan Hnízdil - Největší chorobou je strach  15.3.2021](https://www.youtube.com/watch?v=fm4OhS9N4Q8)
