@@ -4,6 +4,10 @@
   }
 </style>
 
+---
+title: Kristiánovy stránky
+---
+
 # Kristián Oplt
 
 ## Knihy
