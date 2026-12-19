@@ -43,6 +43,8 @@ title: Vlasta stránky
 
 # Vlasta Opltová
 
+## [Lékařské zprávy](https://drive.google.com/drive/folders/1yhSZQa0HhHlzRk2aozuPIcxsC6QPcHAP){:target="_blank"}
+
 ## Knihy
 
 ### Václav Erben
