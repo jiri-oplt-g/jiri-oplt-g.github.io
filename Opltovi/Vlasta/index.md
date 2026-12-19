@@ -4,7 +4,13 @@ title: Vlasta stránky
 
 <style>
   body {
-    background-color: orange;
+    /* Záložní šedá barva, než se obrázek načte */
+    background-color: #b8b8b8; 
+  
+    /* Opakování SVG dlaždice po celé stránce */
+    background-image: url("Vlasta.svg");
+    background-repeat: repeat;
+    background-size: 240px 100px;
   }
 </style>
 
