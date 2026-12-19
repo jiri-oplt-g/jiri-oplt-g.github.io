@@ -19,4 +19,4 @@ title: Opltovi - rozcestník
 - [Kristián](Kristian/index.md)
 - Kristýna 
 - Jirka
-- Vlasta
+- [Vlasta](Vlasta/index.md)
