@@ -8,7 +8,7 @@ title: Opltovi - rozcestník
   }
 </style>
 
-- [Kristián]("Kristian/index.md")
+- [Kristián](Kristian/index.md)
 - Kristýna 
 - Jirka
 - Vlasta
