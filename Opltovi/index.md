@@ -4,7 +4,15 @@ title: Opltovi - rozcestník
 
 <style>
   body {
-    background-color: beige;
+    background-color: #f1f5f9;
+    background-image: radial-gradient(#94a3b8 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+  .markdown-body {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
   }
 </style>
 
