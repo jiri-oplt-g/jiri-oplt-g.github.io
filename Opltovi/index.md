@@ -8,7 +8,7 @@ title: Opltovi - rozcestník
   }
 </style>
 
-- [Kristián]("https://github.com/jiri-oplt-g/jiri-oplt-g.github.io/Kristian/index.md")
+- [Kristián]("https://jiri-oplt-g.github.io/Opltovi/Kristian/index.md")
 - Kristýna 
 - Jirka
 - Vlasta
