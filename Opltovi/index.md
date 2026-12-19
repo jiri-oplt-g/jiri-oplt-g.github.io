@@ -22,3 +22,6 @@ title: Opltovi - rozcestník
 - Kristýna 
 - Jirka
 - [Vlasta](Vlasta/index.md)
+
+### Fotky
+- [Archivované](https://drive.google.com/drive/folders/1rx9DGObu_LybQilZUhHIbmV9AaXXmc1S){:target="_blank"}
