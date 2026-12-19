@@ -25,3 +25,5 @@ title: Opltovi - rozcestník
 
 ### Fotky
 - [Archivované](https://drive.google.com/drive/folders/1rx9DGObu_LybQilZUhHIbmV9AaXXmc1S){:target="_blank"}
+- [K archivaci - minulé roky](https://drive.google.com/drive/folders/1FSmckt3MPwHiyuTtf1spfFirRuEg3OsT){:target="_blank"}
+- [K archivaci - poslední rok](https://drive.google.com/drive/folders/1bsGjLA8x6CUJq8NDW5MoPqB-vv4PQWiI){:target="_blank"}
