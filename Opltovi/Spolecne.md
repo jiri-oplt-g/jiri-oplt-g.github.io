@@ -4,7 +4,7 @@ title: Společné
 
 <style>
   body {
-    background-color: LightGoldenrodYellow;
+    background-color: YellowGreen;
   }
 </style>
 
