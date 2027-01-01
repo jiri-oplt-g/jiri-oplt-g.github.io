@@ -57,6 +57,12 @@ Modlou mohou být další vášně jako třeba zážitky. Člověk, který začn
 Jak je to tedy správně ? Na tom pomyslném piedestalu v lidské mysli musí být Bůh, ten který celý systém vytvořil a takto vytvořil i člověka, aby takto fungoval. A dal mu svobodnou vůli, aby se rozhodl, co na ten piedestal dá. Jestli Krista anebo nějaké svoje modly. Ale piedestal nikdy není prázdný. Takto prostě člověk funguje. Bůh není nějaký neosobní, nepoznatelný, abstraktní. Celá Bible je o tom, že se dává člověku poznávat. Bible není o chválení člověka, ale o chválení Boha. A s tím se člověk učí i moudrosti, která není z jeho hlavy a nikdy by na to sám nemohl přijít. Kristus přišel na svět, aby lidé viděli a ne aby žili ve tmě:  
   
 *Já jsem přišel na svět jako světlo, aby nikdo, kdo ve mne věří, nezůstal ve tmě.*  
+
+A opět jsou tací, kteří mají jiné světlo. A tvrdí, že v té tmě vidí. A moc rádi mají ve znaku sovu - jako znamení toho, že jsou schopni tmu prohlédnout. Třeba takoví luciferiáni. Kdo je pro ně tím světlem ? Čí učení následují ?  
+A tito lidé mají přímé vazby do OSN. Co třeba téma "udržitelnosti" ? Odkud se to vzalo ?
+*The Lucis Trust runs a blog, "World Goodwill", which focuses on defining new Sustainable Development Goals for humanity.*
+
+[Lucis Trust](https://en.wikipedia.org/wiki/Lucis_Trust){:target="_blank"}
   
 Boží slovo bylo a vždy bude nepopulární. Protože učí pravý opak toho, co učí tento svět. A také je to opak toho, co učí všechna ostatní náboženství. Ta učí dělej to či ono, snaž se, dělej tyto rituály a budeš OK. Všechno je to na člověku. Kristus učí pravý opak. Dokonáno jest ! Stačí to jen pochopit a přijmout jako dar. Stejně tak Bible vše odkrývá, pravda je nalezena. Ne jako ti, kteří hledají odpovědi v knihkupectví s příznačným názvem "Hledající". Nešťastníci, kteří celý život jen hledají, hledají, ale stále nenalézají. Protože tam, kde hledají, nic není.  
   
