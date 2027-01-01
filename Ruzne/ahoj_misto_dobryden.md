@@ -66,7 +66,9 @@ A tito lidé mají přímé vazby do OSN. Co třeba téma "udržitelnosti" ? Odk
 
 Knihovna Lucis Trust vedle pobočky OSN - viz ukazatele na stěně - to není náhoda:
 
-[Inside Lucis Trust](https://www.youtube.com/watch?v=IAFYF7836Lw){:target="_blank"}
+[Inside Lucis Trust](https://www.youtube.com/watch?v=IAFYF7836Lw){:target="_blank"}  
+
+Co k tomu říci ? Je to jako s originálem a padělky. Je jen jeden originál a mnoho padělků. Některé zdařilejší, některé primitivnější. Kristus je originál. A padělků plná knihovna. Padělků, které nabízejí nejrůznější duchovní nauky a spiritualismus. Které se tváří jako pravda.
   
 Boží slovo bylo a vždy bude nepopulární. Protože učí pravý opak toho, co učí tento svět. A také je to opak toho, co učí všechna ostatní náboženství. Ta učí dělej to či ono, snaž se, dělej tyto rituály a budeš OK. Všechno je to na člověku. Kristus učí pravý opak. Dokonáno jest ! Stačí to jen pochopit a přijmout jako dar. Stejně tak Bible vše odkrývá, pravda je nalezena. Ne jako ti, kteří hledají odpovědi v knihkupectví s příznačným názvem "Hledající". Nešťastníci, kteří celý život jen hledají, hledají, ale stále nenalézají. Protože tam, kde hledají, nic není.  
   
