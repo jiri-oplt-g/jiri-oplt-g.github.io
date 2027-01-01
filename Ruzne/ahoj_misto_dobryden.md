@@ -59,10 +59,14 @@ Jak je to tedy správně ? Na tom pomyslném piedestalu v lidské mysli musí b�
 *Já jsem přišel na svět jako světlo, aby nikdo, kdo ve mne věří, nezůstal ve tmě.*  
 
 A opět jsou tací, kteří mají jiné světlo. A tvrdí, že v té tmě vidí. A moc rádi mají ve znaku sovu - jako znamení toho, že jsou schopni tmu prohlédnout. Třeba takoví luciferiáni. Kdo je pro ně tím světlem ? Čí učení následují ?  
-A tito lidé mají přímé vazby do OSN. Co třeba téma "udržitelnosti" ? Odkud se to vzalo ?
+A tito lidé mají přímé vazby do OSN. Co třeba téma "udržitelnosti" ? Odkud se to vzalo ?  
 *The Lucis Trust runs a blog, "World Goodwill", which focuses on defining new Sustainable Development Goals for humanity.*
 
-[Lucis Trust](https://en.wikipedia.org/wiki/Lucis_Trust){:target="_blank"}
+[Lucis Trust](https://en.wikipedia.org/wiki/Lucis_Trust){:target="_blank"}  
+
+Knihovna Lucis Trust vedle pobočky OSN - viz ukazatele na stěně - to není náhoda:
+
+[Inside Lucis Trust](https://www.youtube.com/watch?v=IAFYF7836Lw){:target="_blank"}
   
 Boží slovo bylo a vždy bude nepopulární. Protože učí pravý opak toho, co učí tento svět. A také je to opak toho, co učí všechna ostatní náboženství. Ta učí dělej to či ono, snaž se, dělej tyto rituály a budeš OK. Všechno je to na člověku. Kristus učí pravý opak. Dokonáno jest ! Stačí to jen pochopit a přijmout jako dar. Stejně tak Bible vše odkrývá, pravda je nalezena. Ne jako ti, kteří hledají odpovědi v knihkupectví s příznačným názvem "Hledající". Nešťastníci, kteří celý život jen hledají, hledají, ale stále nenalézají. Protože tam, kde hledají, nic není.  
   
