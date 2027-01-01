@@ -40,6 +40,10 @@ Může to být rodina, děti, peníze, postavení, vzdělání, vlastenectví, s
 
 Ale můžou to být další vášně jako třeba zážitky. Člověk, který začne vyvyšovat svoje zážitky nade vše, opět postavil modlu. Zážitky se stávají tím nejdůležitějším v jeho životě a on jim opět obětuje vše. A jako každá modla vyžaduje uctívání. Takový člověk se všude chlubí svými zážitky a vyvyšuje je. A od ostatních očekává, že budou jeho modlu - jeho zážitky - chválit a vyvyšovat a uctívat. To se tak sejdou třeba v nějaké místnosti a autor zážitků začne promítat. A teď se všichni koukejte, jaké mám zážitky, podívejte se na mou modlu, chvalte ji a uctívejte ! A není to třeba ani říkat nahlas, prostě to přímo visí ve vzduchu a všichni tomu rozumějí. Nebo se modláři sejdou v restauraci u jednoho stolu a začnou nejen hody gatronomické, ale hlavně modlářské. Každý vytasí svoji modlu jako šavli a účastníci se začnou navzájem sekat svými modlami v zápase o to, čí modla je nejlepší.
 
+Jak je to tedy správně ? Na tom pomyslném piedestalu v lidské mysli musí být Bůh, ten který celý systém vytvořil a takto vytvořil i člověka, aby takto fungoval. A dal mu svobodnou vůli, aby se rozhodl, co na ten piedestal dá. Jestli Krista anebo nějaké svoje modly. Ale piedestal nikdy není prázdný. Takto prostě člověk funguje. Bůh není nějaký neosobní, nepoznatelný, abstraktní. Celá Bible je o tom, že se dává člověku poznávat. Bible není o chválení člověka, ale o chválení Boha. A s tím se člověk učí i moudrosti, která není z jeho hlavy a nikdy by na to sám nemohl přijít. Kristus přišel na svět, aby lidé viděli a ne aby žili ve tmě:  
+
+*Já jsem přišel na svět jako světlo, aby nikdo, kdo ve mne věří, nezůstal ve tmě.*
+
 
 
 
