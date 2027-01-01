@@ -13,6 +13,18 @@ Dříve také slova následovaly činy. Dnes máme takovou slovní inflaci. Ří
 A tak jsou místo činů stále vynalézána další a další nová slova, stále více bez obsahu, stále více abstraktní.
 **Takže proti výměně fráze "Dobrý den" za frázi "Ahoj" nic nemám.** Jsou to stejně jen bezobsažné fráze.  
 
+
+### Inflace slov dnes
+
 Ke shlédbutí nabízím jedno kázání, kde je trefně rozebíráno právě téma bezobsažnosti dnes používaných slov důležitost nazývat věci pravým jménem. Jinak tady máme novodobý Babylon, kdy lidé sice mluví stejným jazykem, používají stejná slova, ale pod obsahem slov si každý představuje něco jiného a tak se samozřejmě nemohou domluvit. Jsem přesvědčený, že tento zmatek je tady vyvoláván zcela záměrně a má svůj účel a cíl, ale to tady teď nechci rozebírat.   
 
-[Aleš Franc - Nazývať veci pravým menom](https://www.youtube.com/watch?v=05jMDzrh4sc){:target="_blank"}
+[Aleš Franc - Nazývať veci pravým menom](https://www.youtube.com/watch?v=05jMDzrh4sc){:target="_blank"}  
+
+Neodpustím si úryvek z jedné už dost staré písně Daniela Landy - slovo už nic neznamená :
+
+*Křivost na křivost se každým dnem jen prohlubuje,
+Slovo už nic neznamená, nechuť všema prostupuje
+Český holky, český kluky, český pivo obklopuje
+Zachraňme si čest tím hlavním, co nás tu všechny spojuje*
+
+
