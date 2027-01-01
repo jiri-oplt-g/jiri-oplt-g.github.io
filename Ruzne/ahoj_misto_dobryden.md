@@ -83,7 +83,7 @@ Ani v těch zcela zjevných podobách :
 
 Mít účast na modloslužbě je přesný opak bohoslužby. Nelze sloužit dvěma pánům.
 
-[Nebuďte účastníky démonů | 1. Korintským 10:16-22](https://www.youtube.com/watch?v=qRwsTf3RMEk){:target="_blank"}  
+[Nebuďte účastníky démonů - 1. Korintským 10:16-22](https://www.youtube.com/watch?v=qRwsTf3RMEk){:target="_blank"}  
 
 A je to tak. Maso obětované modlám nic neznamená. Ale když maso pojídám při modloslužbě, mám na ní nutně účast. A co třeba místo masa dortíček. Pojď, máme tam párty. Přijď si k nám sednout, právě tam vyzdvihujeme a oslavujeme svoje modle. Měj s námi na tomto účast a spapej si dortíček s námi.  
 
