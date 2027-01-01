@@ -109,6 +109,11 @@ Mít účast na modloslužbě je přesný opak bohoslužby. Nelze sloužit dvěm
 
 A je to tak. Maso obětované modlám nic neznamená. Ale když maso pojídám při modloslužbě, mám na ní nutně účast. A co třeba místo masa dortíček. Pojď, máme tam párty. Přijď si k nám sednout, právě tam vyzdvihujeme a oslavujeme svoje modly. Měj s námi na tomto účast a spapej si dortíček s námi.  
 
+Já ale do lidských srdcí nevidím a jsem za to rád, že jsem toho ušetřen. Mně úplně stačí, co vidím v tom mém. Jak už jsem naznačil, modlářství je postoj lidského srdce. Pokud někdo něčemu nebo někomu propadne, je tím zotročen a stává se to pro něj modlou. A to platí i o lidských vztazích. Vždy je třeba vidět toho druhého i s jeho negativními vlastnostmi. Nikdo není dokonalý a pokud se někdo stane modlou, je zle. Jediný dokonalý člověk, který kdy žil, byl Ježíš Kristus. 
+
+[Jak víš, že je někdo "ten pravý"](https://www.youtube.com/watch?v=2jZx52XqgWg){:target="_blank"}
+
+
 
 
 
