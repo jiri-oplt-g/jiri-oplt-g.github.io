@@ -20,7 +20,7 @@ Ke shlédnutí nabízím jedno kázání, kde je trefně rozebíráno právě t�
 
 [Aleš Franc - Nazývať veci pravým menom](https://www.youtube.com/watch?v=05jMDzrh4sc){:target="_blank"}  
 
-Neodpustím si úryvek z jedné už dost staré písně Daniela Landy - slovo už nic neznamená :
+Neodpustím si úryvek z jedné už dost staré písně Daniela Landy, kde kritizuje, že slovo už nic neznamená :
 
 *Křivost na křivost se každým dnem jen prohlubuje,  
 Slovo už nic neznamená, nechuť všema prostupuje  
@@ -33,6 +33,9 @@ Zachraňme si čest tím hlavním, co nás tu všechny spojuje*
 Už před několika lety jsem se snažil v souvislosti s knihou *Čtyři dohody* trochu poodhalit, co je to vlastně ta nahota a jak s tím úzce souvisí modlářství: 
 
 [Nahota v Bibli je znamením hanby](https://docs.google.com/document/d/1gXCWAfDPlenQeudFg70BUjl-Y2sEnxForvEkbiqGSv8){:target="_blank"}
+
+Každý člověk má ve své mysli ten pomyslný piedestal, na který něco staví. Je to něco, co je pro něj to "nej", znamená to nejvíc, stojí to pro něj na nejvyšším místě a má to v jeho životě i rozhodování tu nejvyšší prioritu a vliv. Nemusí to být nutně jedna věc, ale celý soubor nějakých věcí.  
+Může to být rodina, děti, peníze, postavení, vzdělání, muzika, sport, zážitky, ... Každá z těch věcí může být sama o sobě dobrá. 
 
 
 
