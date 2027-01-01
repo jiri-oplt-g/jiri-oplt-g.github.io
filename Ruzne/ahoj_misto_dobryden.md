@@ -48,7 +48,9 @@ A taková sekta může skončit až takto:
 
 Pokud by ti lidé znali Boží slovo, velmi rychle by poznali, že se jedná o sektu a není to v souladu s Biblí. A okamžitě by měli vzít nohy na ramena a utíkat pryč už na začátku, kdy poprvé slyšeli ty lidi říkat tomu jejich vůdci "Otče". Protože:  
 
-*A nikoho nenazývejte na zemi svým Otcem, neboť jediný je váš Otec, ten nebeský.*
+*A nikoho nenazývejte na zemi svým Otcem, neboť jediný je váš Otec, ten nebeský.*  
+
+Myslím, že svatému otci ve Vatikánu by se to asi vůbec nelíbilo.  
 
 Modlou mohou být další vášně jako třeba zážitky. Člověk, který začne vyvyšovat svoje zážitky nade vše, opět postavil modlu. Zážitky se stávají tím nejdůležitějším v jeho životě a on jim opět obětuje vše. A jako každá modla vyžaduje uctívání. Takový člověk se všude chlubí svými zážitky a vyvyšuje je. A od ostatních očekává, že budou jeho modlu - jeho zážitky - chválit a vyvyšovat a uctívat. To se tak sejdou třeba v nějaké místnosti a autor zážitků začne promítat. A teď se všichni koukejte, jaké mám zážitky, podívejte se na mou modlu, chvalte ji a uctívejte ! A není to třeba ani říkat nahlas, prostě to přímo visí ve vzduchu a všichni tomu rozumějí. Nebo se modláři sejdou v restauraci u jednoho stolu a začnou nejen hody gastronomické, ale hlavně modlářské. Každý vytasí svoji modlu jako šavli a účastníci se začnou navzájem sekat svými modlami v zápase o to, čí modla je nejlepší. Hrůza.
 
