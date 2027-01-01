@@ -81,12 +81,12 @@ Ani v těch zcela zjevných podobách :
 
 [Největší satanistická show na světě - QLIMAX](https://drive.google.com/file/d/1lSqwg9_JdZZjy5k510G8MnB8iTuIZeNQ){:target="_blank"}
 
-Mít účast na modloslužbě je přesný opak bohoslužby. Nelze sloužit dvěma pánům.
+Mít účast na modloslužbě je přesný opak bohoslužby. Nelze sloužit dvěma pánům.  
 (od 37:30 min. - jak může vypadat taková moderní modloslužba)
 
 [Nebuďte účastníky démonů - 1. Korintským 10:16-22](https://www.youtube.com/watch?v=qRwsTf3RMEk){:target="_blank"}  
 
-A je to tak. Maso obětované modlám nic neznamená. Ale když maso pojídám při modloslužbě, mám na ní nutně účast. A co třeba místo masa dortíček. Pojď, máme tam párty. Přijď si k nám sednout, právě tam vyzdvihujeme a oslavujeme svoje modle. Měj s námi na tomto účast a spapej si dortíček s námi.  
+A je to tak. Maso obětované modlám nic neznamená. Ale když maso pojídám při modloslužbě, mám na ní nutně účast. A co třeba místo masa dortíček. Pojď, máme tam párty. Přijď si k nám sednout, právě tam vyzdvihujeme a oslavujeme svoje modly. Měj s námi na tomto účast a spapej si dortíček s námi.  
 
 
 
