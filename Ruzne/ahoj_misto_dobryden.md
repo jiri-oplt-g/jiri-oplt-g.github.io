@@ -50,22 +50,42 @@ Pokud by ti lidé znali Boží slovo, velmi rychle by poznali, že se jedná o s
 
 *A nikoho nenazývejte na zemi svým Otcem, neboť jediný je váš Otec, ten nebeský.*
 
-Modlou mohou být další vášně jako třeba zážitky. Člověk, který začne vyvyšovat svoje zážitky nade vše, opět postavil modlu. Zážitky se stávají tím nejdůležitějším v jeho životě a on jim opět obětuje vše. A jako každá modla vyžaduje uctívání. Takový člověk se všude chlubí svými zážitky a vyvyšuje je. A od ostatních očekává, že budou jeho modlu - jeho zážitky - chválit a vyvyšovat a uctívat. To se tak sejdou třeba v nějaké místnosti a autor zážitků začne promítat. A teď se všichni koukejte, jaké mám zážitky, podívejte se na mou modlu, chvalte ji a uctívejte ! A není to třeba ani říkat nahlas, prostě to přímo visí ve vzduchu a všichni tomu rozumějí. Nebo se modláři sejdou v restauraci u jednoho stolu a začnou nejen hody gatronomické, ale hlavně modlářské. Každý vytasí svoji modlu jako šavli a účastníci se začnou navzájem sekat svými modlami v zápase o to, čí modla je nejlepší.
+Modlou mohou být další vášně jako třeba zážitky. Člověk, který začne vyvyšovat svoje zážitky nade vše, opět postavil modlu. Zážitky se stávají tím nejdůležitějším v jeho životě a on jim opět obětuje vše. A jako každá modla vyžaduje uctívání. Takový člověk se všude chlubí svými zážitky a vyvyšuje je. A od ostatních očekává, že budou jeho modlu - jeho zážitky - chválit a vyvyšovat a uctívat. To se tak sejdou třeba v nějaké místnosti a autor zážitků začne promítat. A teď se všichni koukejte, jaké mám zážitky, podívejte se na mou modlu, chvalte ji a uctívejte ! A není to třeba ani říkat nahlas, prostě to přímo visí ve vzduchu a všichni tomu rozumějí. Nebo se modláři sejdou v restauraci u jednoho stolu a začnou nejen hody gatronomické, ale hlavně modlářské. Každý vytasí svoji modlu jako šavli a účastníci se začnou navzájem sekat svými modlami v zápase o to, čí modla je nejlepší. Hrůza.
 
 Jak je to tedy správně ? Na tom pomyslném piedestalu v lidské mysli musí být Bůh, ten který celý systém vytvořil a takto vytvořil i člověka, aby takto fungoval. A dal mu svobodnou vůli, aby se rozhodl, co na ten piedestal dá. Jestli Krista anebo nějaké svoje modly. Ale piedestal nikdy není prázdný. Takto prostě člověk funguje. Bůh není nějaký neosobní, nepoznatelný, abstraktní. Celá Bible je o tom, že se dává člověku poznávat. Bible není o chválení člověka, ale o chválení Boha. A s tím se člověk učí i moudrosti, která není z jeho hlavy a nikdy by na to sám nemohl přijít. Kristus přišel na svět, aby lidé viděli a ne aby žili ve tmě:  
   
 *Já jsem přišel na svět jako světlo, aby nikdo, kdo ve mne věří, nezůstal ve tmě.*  
+  
+Boží slovo bylo a vždy bude nepopulární. Protože učí pravý opak toho, co učí tento svět. A také je to opak toho, co učí všechna ostatní náboženství. Ta učí dělej to či ono, snaž se, dělej tyto rituály a budeš OK. Všechno je to na člověku. Kristus učí pravý opak. Dokonáno jest ! Stačí to jen pochopit a přijmout jako dar. Stejně tak Bible vše odkrývá, pravda je nalezena. Ne jako ti, kteří hledají odpovědi v knihkupectví s příznačným názvem "Hledající". Nešťastníci, kteří celý život jen hledají, hledají, ale stále nenalézají. Protože tam, kde hledají, nic není.  
+  
+[Nepopulární](https://www.youtube.com/watch?v=3T-wWiYUJQA){:target="_blank"}
 
 Pouze optikou Božího slova lze poznávat pravou podstatu věcí. jde do hloubky. Přesný opak dnešní povrchní doby, kde je člověk zahlcován kvantitou, aby musel stále jen do padnutí běžet ten krysí závod a neměl nikdy čas se zastavit a začít přemýšlet do hloubky. Je mu vnucována myšlenka, že pokud se jen na chvilku zastaví, tak ho všichni předběhnou a stane se z něj looser. A ano, Boží slovo je dvojsečné. Na jednu stranu odhaluje věci a lidi kolem, ale taky umí pěkně zatnout do živého směrem k tomu, kdo ho používá. Aby si člověk nemyslel, že je na tom o něco lépe než ostatní.
   
 *Neboť Boží slovo je živé, činné a ostřejší než jakýkoli dvousečný meč; proniká až do rozdělení duše a ducha, kloubů a morku a je schopné rozsoudit myšlenky a postoje srdce.*  
 
-Jak viděl apoštol Pavel sám sebe - svojí tělesnou hříšnou podstatu :
-
+Jak viděl apoštol Pavel sám sebe - svojí tělesnou hříšnou podstatu. Já nešťastný člověk, kdo mě vysvobodí z těla této smrti :
+  
 [Římanům 7. kapitola](https://www.obohu.cz/bible/index.php?styl=CSP&kap=7&k=R){:target="_blank"}
+  
+A hned v další kapitole je odpověď na tuto otázku :  
+
+[Římanům 8. kapitola](https://www.obohu.cz/bible/index.php?styl=CSP&k=R&kap=8){:target="_blank"}
 
 
+### Závěr
 
+Nemám zájem se účastnit modloslužeb v jakékoli podobě, protože je mi z toho špatně.  
+Ani v těch méně nápadných podobách.  
+Ani v těch zcela zjevných podobách :  
+
+[Největší satanistická show na světě - QLIMAX](https://drive.google.com/file/d/1lSqwg9_JdZZjy5k510G8MnB8iTuIZeNQ){:target="_blank"}
+
+Mít účast na modloslužbě je přesný opak bohoslužby. Nelze sloužit dvěma pánům.
+
+[Nebuďte účastníky démonů | 1. Korintským 10:16-22](https://www.youtube.com/watch?v=qRwsTf3RMEk){:target="_blank"}  
+
+A je to tak. Maso obětované modlám nic neznamená. Ale když maso pojídám při modloslužbě, mám na ní nutně účast. A co třeba místo masa dortíček. Pojď, máme tam párty. Přijď si k nám sednout, právě tam vyzdvihujeme a oslavujeme svoje modle. Měj s námi na tomto účast a spapej si dortíček s námi.  
 
 
 
