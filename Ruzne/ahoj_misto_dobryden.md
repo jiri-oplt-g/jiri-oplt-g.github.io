@@ -1,6 +1,6 @@
 ### Předmluva
 
-Zatím stále ještě máme a to dokonce prostřednictvím Ústavy České republiky garantovaná dvě základní práva. A to právo svobody slova a právo svobodného vyznání. Jinými slovy právo věřit tomu, čemu věřit chci. Chápu, že se to mnohým nelíbí a je snaha to změnit. Pod rouškou boje proti tzv. dezinformacím, terorismu, fundamentalismu a je mnoho dalších bezobsažných slov, pod které se dá schovat prakticky úplně cokoli.  
+Zatím stále ještě máme a to dokonce prostřednictvím Ústavy České republiky garantovaná dvě základní práva. A to právo svobody slova a právo svobodného vyznání. Jinými slovy právo věřit tomu, čemu věřit chci. Chápu, že se to mnohým nelíbí a je snaha to změnit. Pod rouškou boje proti tzv. dezinformacím, terorismu, fundamentalismu a je mnoho dalších bezobsažných slov, pod která se dá schovat prakticky úplně cokoli.  
 Nikoho tedy nenutím číst dále to, co píši. A je to tak zcela v pořádku. Každý má právo na svůj názor. Já tady jen ukazuji sepsaný ten můj.  
 A je na každém, jestli bude souhlasit anebo ne.
 
@@ -16,7 +16,7 @@ A tak jsou místo činů stále vynalézána další a další nová slova, stá
 
 ### Inflace slov dnes
 
-Ke shlédnutí nabízím jedno kázání, kde je trefně rozebíráno právě téma bezobsažnosti dnes používaných slov důležitost nazývat věci pravým jménem. Jinak tady máme novodobý Babylon, kdy lidé sice mluví stejným jazykem, používají stejná slova, ale pod obsahem slov si každý představuje něco jiného a tak se samozřejmě nemohou domluvit. Jsem přesvědčený, že tento zmatek je tady vyvoláván zcela záměrně a má svůj účel a cíl, ale to tady teď nechci rozebírat.   
+Ke shlédnutí nabízím jedno kázání, kde je trefně rozebíráno právě téma bezobsažnosti dnes používaných slov a důležitost nazývat věci pravým jménem. Jinak tady máme novodobý Babylon, kdy lidé sice mluví stejným jazykem, používají stejná slova, ale pod obsahem slov si každý představuje něco jiného a tak se samozřejmě nemohou domluvit. Jsem přesvědčený, že tento zmatek je tady vyvoláván zcela záměrně a má svůj účel a cíl, ale to tady teď nechci rozebírat.   
 
 [Aleš Franc - Nazývať veci pravým menom](https://www.youtube.com/watch?v=05jMDzrh4sc){:target="_blank"}  
 
@@ -37,6 +37,18 @@ Už před několika lety jsem se snažil v souvislosti s knihou *Čtyři dohody*
 Každý člověk má ve své mysli ten pomyslný piedestal, na který něco staví. Je to něco, co je pro něj to "nej", znamená to nejvíc, stojí to pro něj na nejvyšším místě a má to v jeho životě i rozhodování tu nejvyšší prioritu a vliv. Nemusí to být nutně jedna věc, ale celý soubor nějakých věcí.  
 
 Může to být rodina, děti, peníze, postavení, vzdělání, vlastenectví, sběratelství, muzika, sport, zážitky, ... Každá z těch věcí může být sama o sobě dobrá. A má své místo a míru. Ale jestliže si někdo vytáhne nějakou věc a začne ji nepřirozeně vyvyšovat nad ostatní věci, klást na ní nepřirozený důraz, začne se ta věc stávat v životě člověka modlou. A začne to být toxické a patologické. Například pokud někdo dbá o svůj zevnějšek, je to dobré. Ale jakmile se vše v životě toho člověka začne točit jen a pouze kolem vzhledu, začne to být patologické a i směšné. Filmové celebrity by mohly vyprávět. Jejich vzhled se pro ně stává modlou. A oni této modle jsou schopni obětovat vše. Svoje peníze, svůj čas, svoje zdraví. Nebo člověk, který propadne sběratelské vášni naplno.  
+
+Přesně stejným způsobem začaly vznikat i hereze v církvi. Někdo si vybral nějakou nauku, která sama o sobě mohla být dobrá. Ale začal na ní klást nepřirozený důraz, až to skončilo nějakou hroznou sektou. 
+
+[Aleš Franc - Křížem proti herezi](https://www.youtube.com/watch?v=MYmAlAmQJak){:target="_blank"}  
+
+A taková sekta může skončit až takto:
+
+[Svatyně zla](https://www.youtube.com/watch?v=BrLKalmn5Zk){:target="_blank"}
+
+Pokud by ti lidé znali Boží slovo, velmi rychle by poznali, že se jedná o sektu a není to v souladu s Biblí. A okamžitě by měli vzít nohy na ramena a utíkat pryč už na začátku, kdy poprvé slyšeli ty lidi říkat tomu jejich vůdci "Otče". Protože:  
+
+*A nikoho nenazývejte na zemi svým Otcem, neboť jediný je váš Otec, ten nebeský.*
 
 Ale můžou to být další vášně jako třeba zážitky. Člověk, který začne vyvyšovat svoje zážitky nade vše, opět postavil modlu. Zážitky se stávají tím nejdůležitějším v jeho životě a on jim opět obětuje vše. A jako každá modla vyžaduje uctívání. Takový člověk se všude chlubí svými zážitky a vyvyšuje je. A od ostatních očekává, že budou jeho modlu - jeho zážitky - chválit a vyvyšovat a uctívat. To se tak sejdou třeba v nějaké místnosti a autor zážitků začne promítat. A teď se všichni koukejte, jaké mám zážitky, podívejte se na mou modlu, chvalte ji a uctívejte ! A není to třeba ani říkat nahlas, prostě to přímo visí ve vzduchu a všichni tomu rozumějí. Nebo se modláři sejdou v restauraci u jednoho stolu a začnou nejen hody gatronomické, ale hlavně modlářské. Každý vytasí svoji modlu jako šavli a účastníci se začnou navzájem sekat svými modlami v zápase o to, čí modla je nejlepší.
 
