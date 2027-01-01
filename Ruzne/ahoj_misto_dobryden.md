@@ -35,7 +35,11 @@ Už před několika lety jsem se snažil v souvislosti s knihou *Čtyři dohody*
 [Nahota v Bibli je znamením hanby](https://docs.google.com/document/d/1gXCWAfDPlenQeudFg70BUjl-Y2sEnxForvEkbiqGSv8){:target="_blank"}
 
 Každý člověk má ve své mysli ten pomyslný piedestal, na který něco staví. Je to něco, co je pro něj to "nej", znamená to nejvíc, stojí to pro něj na nejvyšším místě a má to v jeho životě i rozhodování tu nejvyšší prioritu a vliv. Nemusí to být nutně jedna věc, ale celý soubor nějakých věcí.  
-Může to být rodina, děti, peníze, postavení, vzdělání, muzika, sport, zážitky, ... Každá z těch věcí může být sama o sobě dobrá. 
+
+Může to být rodina, děti, peníze, postavení, vzdělání, vlastenectví, sběratelství, muzika, sport, zážitky, ... Každá z těch věcí může být sama o sobě dobrá. A má své místo a míru. Ale jestliže si někdo vytáhne nějakou věc a začne ji nepřirozeně vyvyšovat nad ostatní věci, klást na ní nepřirozený důraz, začne se ta věc stávat v životě člověka modlou. A začne to být toxické a patologické. Například pokud někdo dbá o svůj zevnějšek, je to dobré. Ale jakmile se vše v životě toho člověka začne točit jen a pouze kolem vzhledu, začne to být patologické a i směšné. Filmové celebrity by mohly vyprávět. Jejich vzhled se pro ně stává modlou. A oni této modle jsou schopni obětovat vše. Svoje peníze, svůj čas, svoje zdraví. Nebo člověk, který propadne sběratelské vášni naplno.  
+
+Ale můžou to být další vášně jako třeba zážitky. Člověk, který začne vyvyšovat svoje zážitky nade vše, opět postavil modlu. Zážitky se stávají tím nejdůležitějším v jeho životě a on jim opět obětuje vše. A jako každá modla vyžaduje uctívání. Takový člověk se všude chlubí svými zážitky a vyvyšuje je. A od ostatních očekává, že budou jeho modlu - jeho zážitky - chválit a vyvyšovat a uctívat. To se tak sejdou třeba v nějaké místnosti a autor zážitků začne promítat. A teď se všichni koukejte, jaké mám zážitky, podívejte se na mou modlu, chvalte ji a uctívejte ! A není to třeba ani říkat nahlas, prostě to přímo visí ve vzduchu a všichni tomu rozumějí. Nebo se modláři sejdou v restauraci u jednoho stolu a začnou nejen hody gatronomické, ale hlavně modlářské. Každý vytasí svoji modlu jako šavli a účastníci se začnou navzájem sekat svými modlami v zápase o to, čí modla je nejlepší.
+
 
 
 
