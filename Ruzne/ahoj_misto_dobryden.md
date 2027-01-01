@@ -11,12 +11,12 @@ Proti tykání nic nemám. V dnešní neuvěřitelně povrchní a pokrytecké do
 V mainstreamových médiích a nejen tam nám každý den mění obsah slov a redefinují, co si máme myslet.
 Dříve také slova následovaly činy. Dnes máme takovou slovní inflaci. Říci něco je levné, nic to nestojí. Slova nenásledují činy. 
 A tak jsou místo činů stále vynalézána další a další nová slova, stále více bez obsahu, stále více abstraktní.
-**Takže proti výměně fráze "Dobrý den" za frázi "Ahoj" nic nemám.** Jsou to stejně jen bezobsažné fráze.  
+**Takže proti výměně fráze "Dobrý den" za frázi "Ahoj" nic nemám.** Jsou to stejně jen bezobsažné fráze a nic se tím nemění.  
 
 
 ### Inflace slov dnes
 
-Ke shlédbutí nabízím jedno kázání, kde je trefně rozebíráno právě téma bezobsažnosti dnes používaných slov důležitost nazývat věci pravým jménem. Jinak tady máme novodobý Babylon, kdy lidé sice mluví stejným jazykem, používají stejná slova, ale pod obsahem slov si každý představuje něco jiného a tak se samozřejmě nemohou domluvit. Jsem přesvědčený, že tento zmatek je tady vyvoláván zcela záměrně a má svůj účel a cíl, ale to tady teď nechci rozebírat.   
+Ke shlédnutí nabízím jedno kázání, kde je trefně rozebíráno právě téma bezobsažnosti dnes používaných slov důležitost nazývat věci pravým jménem. Jinak tady máme novodobý Babylon, kdy lidé sice mluví stejným jazykem, používají stejná slova, ale pod obsahem slov si každý představuje něco jiného a tak se samozřejmě nemohou domluvit. Jsem přesvědčený, že tento zmatek je tady vyvoláván zcela záměrně a má svůj účel a cíl, ale to tady teď nechci rozebírat.   
 
 [Aleš Franc - Nazývať veci pravým menom](https://www.youtube.com/watch?v=05jMDzrh4sc){:target="_blank"}  
 
@@ -26,5 +26,14 @@ Neodpustím si úryvek z jedné už dost staré písně Daniela Landy - slovo u�
 Slovo už nic neznamená, nechuť všema prostupuje
 Český holky, český kluky, český pivo obklopuje
 Zachraňme si čest tím hlavním, co nás tu všechny spojuje*
+
+
+### Nahota a modlářství
+
+Už před několika lety jsem se snažil v souvislosti s knihou *Čtyři dohody* trochu poodhalit, co je to vlastně ta nahota a jak s tím úzce souvisí modlářství: 
+
+[Nahota v Bibli je znamením hanby](https://docs.google.com/document/d/1gXCWAfDPlenQeudFg70BUjl-Y2sEnxForvEkbiqGSv8){:target="_blank"}
+
+
 
 
