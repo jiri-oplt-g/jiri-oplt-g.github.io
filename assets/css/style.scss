@@ -1,0 +1,9 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Skrytí horního odkazu na hlavní stránku (názvu repozitáře) */
+.markdown-body > h1:first-child {
+  display: none;
+}
