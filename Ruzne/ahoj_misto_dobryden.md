@@ -44,9 +44,14 @@ Jak je to tedy správně ? Na tom pomyslném piedestalu v lidské mysli musí b�
   
 *Já jsem přišel na svět jako světlo, aby nikdo, kdo ve mne věří, nezůstal ve tmě.*  
 
-Pouze optikou Božího slova lze poznávat pravou podstatu věcí. jde do hloubky. Přesný opak dnešní povrchní doby, kde je člověk zahlcován kvantitou, aby musel stále jen do padnutí běžet ten krysí závod a neměl nikdy čas se zastavit a začít přemýšlet do hloubky. Je mu vnucována myšlenka, že pokud se jen na chvilku zastaví, tak ho všichni předběhnou a stane se z něj looser. 
+Pouze optikou Božího slova lze poznávat pravou podstatu věcí. jde do hloubky. Přesný opak dnešní povrchní doby, kde je člověk zahlcován kvantitou, aby musel stále jen do padnutí běžet ten krysí závod a neměl nikdy čas se zastavit a začít přemýšlet do hloubky. Je mu vnucována myšlenka, že pokud se jen na chvilku zastaví, tak ho všichni předběhnou a stane se z něj looser. A ano, Boží slovo je dvojsečné. Na jednu stranu odhaluje věci a lidi kolem, ale taky umí pěkně zatnout do živého směrem k tomu, kdo ho používá. Aby si člověk nemyslel, že je na tom o něco lépe než ostatní.
   
 *Neboť Boží slovo je živé, činné a ostřejší než jakýkoli dvousečný meč; proniká až do rozdělení duše a ducha, kloubů a morku a je schopné rozsoudit myšlenky a postoje srdce.*  
+
+Jak viděl apoštol Pavel sám sebe - svojí tělesnou hříšnou podstatu :
+
+[Římanům 7. kapitola](https://www.obohu.cz/bible/index.php?styl=CSP&kap=7&k=R){:target="_blank"}
+
 
 
 
