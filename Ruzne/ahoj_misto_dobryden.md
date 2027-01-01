@@ -119,12 +119,12 @@ Místo slova spoléhat by možná bylo lepší použít slovo čerpat. Čerpat p
 
 Odkud by měl tedy člověk čerpat, aby nežíznil. Z člověka, z jeho zásobárny chrabrých činů a neuvěřitelných zážitků ? Je to jako cisterna s vodou. Časem ta voda začne zasmrádat, když někdo touto svojí "živou vodou" napájí ty kolem sebe.
 
-*Samařská žena mu řekla: „Jak to, že ty, ač jsi Žid, žádáš mne, samařskou ženu, abych ti dala napít?“ Židé totiž se Samařany nic společného neužívají.*
-*Ježíš jí odpověděl: „Kdybys znala ten Boží dar a věděla, kdo je ten, který ti říká: ‚Dej mi napít‘, požádala bys ty jeho a on by ti dal živou vodu.“*
-*Žena mu řekla: „Pane, nemáš ani vědro a studna je hluboká; odkud tedy máš tu živou vodu?*
-*Jsi snad větší než náš otec Jákob, který nám tuto studnu dal a pil z ní on sám i jeho synové a jeho dobytek?“*
-*Ježíš jí odpověděl: „Každý, kdo pije z této vody, bude opět žíznit.*
-*Kdo by se však napil z vody, kterou mu dám já, nebude nikdy žíznit, ale voda, kterou mu dám, se v něm stane pramenem vody tryskající k věčnému životu.“*
+*Samařská žena mu řekla: „Jak to, že ty, ač jsi Žid, žádáš mne, samařskou ženu, abych ti dala napít?“ Židé totiž se Samařany nic společného neužívají.*  
+*Ježíš jí odpověděl: „Kdybys znala ten Boží dar a věděla, kdo je ten, který ti říká: ‚Dej mi napít‘, požádala bys ty jeho a on by ti dal živou vodu.“*  
+*Žena mu řekla: „Pane, nemáš ani vědro a studna je hluboká; odkud tedy máš tu živou vodu?*  
+*Jsi snad větší než náš otec Jákob, který nám tuto studnu dal a pil z ní on sám i jeho synové a jeho dobytek?“*  
+*Ježíš jí odpověděl: „Každý, kdo pije z této vody, bude opět žíznit.*  
+*Kdo by se však napil z vody, kterou mu dám já, nebude nikdy žíznit, ale voda, kterou mu dám, se v něm stane pramenem vody tryskající k věčnému životu.“*  
 *Ta žena mu řekla: „Pane, dej mi tuto vodu, abych už nežíznila a nemusela sem chodit nabírat.“*
 
 
