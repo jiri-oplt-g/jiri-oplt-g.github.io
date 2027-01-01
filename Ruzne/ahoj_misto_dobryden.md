@@ -22,10 +22,10 @@ Ke shlédnutí nabízím jedno kázání, kde je trefně rozebíráno právě t�
 
 Neodpustím si úryvek z jedné už dost staré písně Daniela Landy - slovo už nic neznamená :
 
-*Křivost na křivost se každým dnem jen prohlubuje,
-Slovo už nic neznamená, nechuť všema prostupuje
-Český holky, český kluky, český pivo obklopuje
-Zachraňme si čest tím hlavním, co nás tu všechny spojuje*
+*Křivost na křivost se každým dnem jen prohlubuje,  
+Slovo už nic neznamená, nechuť všema prostupuje  
+Český holky, český kluky, český pivo obklopuje  
+Zachraňme si čest tím hlavním, co nás tu všechny spojuje*  
 
 
 ### Nahota a modlářství
